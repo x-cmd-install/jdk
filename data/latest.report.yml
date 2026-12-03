@@ -2,29 +2,29 @@ about:
   description: "JDK main-line development https://openjdk.org/projects/jdk"
   license: GPL-2.0
   homepage: 
-  head: 4734aaa
+  head: 48e80b1
   archived: false
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-01T17:02:20Z
+  collectedAt: 2026-12-03T00:14:28Z
 timeline:
   created: 2018-09-17
-  lastCommit: 2026-12-01
+  lastCommit: 2026-12-02
   lastVersion: 
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 23601
-  watcher: 369
-  fork: 6560
+  star: 23603
+  watcher: 367
+  fork: 6562
   release: 0
   contributor: 937
-  pullRequest: 34116
+  pullRequest: 34139
   issue: 0
 language:
-  Java: 393203734
-  C++: 76838618
+  Java: 393293161
+  C++: 76852605
   C: 40881626
   Assembly: 14021921
   Objective-C: 1968485
@@ -55,81 +55,81 @@ language:
   BitBake: 1221
   AMPL: 1138
   Red: 396
-totalBytes: 531896286
+totalBytes: 531999700
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-03
     release: 0
     mergedPR: 1
-    openPR: 183
+    openPR: 157
     closedIssue: 0
     openIssue: 0
-    commit: 229
+    commit: 255
   last60d:
-    since: 2026-10-02
+    since: 2026-10-04
     release: 0
     mergedPR: 4
-    openPR: 250
+    openPR: 230
     closedIssue: 0
     openIssue: 0
-    commit: 574
+    commit: 600
   last90d:
-    since: 2026-09-02
+    since: 2026-09-04
     release: 0
     mergedPR: 4
-    openPR: 295
+    openPR: 269
     closedIssue: 0
     openIssue: 0
-    commit: 899
+    commit: 925
   last180d:
-    since: 2026-06-04
+    since: 2026-06-06
     release: 0
     mergedPR: 8
-    openPR: 354
+    openPR: 328
     closedIssue: 0
     openIssue: 0
-    commit: 1664
+    commit: 1690
   last360d:
-    since: 2025-12-06
+    since: 2025-12-08
     release: 0
     mergedPR: 11
-    openPR: 400
+    openPR: 370
     closedIssue: 0
     openIssue: 0
-    commit: 3205
+    commit: 3231
   last720d:
-    since: 2024-12-11
+    since: 2024-12-13
     release: 0
     mergedPR: 17
-    openPR: 419
+    openPR: 390
     closedIssue: 0
     openIssue: 0
-    commit: 9579
+    commit: 9574
 total:
   release: 0
   mergedPR: 26
-  openPR: 427
+  openPR: 398
   closedIssue: 0
   openIssue: 0
-  commit: 90875
+  commit: 90918
 ---
 path: /home/runner/.x-repo/github.com/openjdk/jdk
-collectedAt: 2026-12-01T17:07:49Z
+collectedAt: 2026-12-03T00:17:32Z
 loc:
   Java:
-    code: 5992679
-    comments: 3344512
-    blanks: 1119699
-    files: 53503
+    code: 5994316
+    comments: 3344921
+    blanks: 1119866
+    files: 53511
   Xml:
     code: 1348319
     comments: 9124
     blanks: 2359
     files: 1596
   Cpp:
-    code: 1034039
-    comments: 263347
-    blanks: 193886
+    code: 1034273
+    comments: 263401
+    blanks: 193940
     files: 3545
   AssemblyGAS:
     code: 404867
@@ -142,10 +142,10 @@ loc:
     blanks: 80827
     files: 1016
   CppHeader:
-    code: 335879
-    comments: 122297
-    blanks: 77354
-    files: 2559
+    code: 335901
+    comments: 122273
+    blanks: 77356
+    files: 2558
   CHeader:
     code: 147190
     comments: 75168
@@ -313,14 +313,14 @@ loc:
     files: 130
   Text:
     code: 0
-    comments: 377001
-    blanks: 24465
+    comments: 377037
+    blanks: 24464
     files: 887
 total:
-  code: 9830407
-  comments: 4329589
-  blanks: 1567581
-  files: 65604
+  code: 9832300
+  comments: 4330064
+  blanks: 1567803
+  files: 65611
 ---
 date: "2026-11-30"
 repo:
