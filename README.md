@@ -14,13 +14,13 @@ x install jdk
 
 ## Code insight
 
-Total: **9,835,189** lines of code across **59771** files in the top 5 languages.
+Total: **9,835,392** lines of code across **59772** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 5,996,127 | 3,345,572 | 1,120,162 | 53523 |
+| Java | 5,996,311 | 3,345,302 | 1,120,196 | 53524 |
 | Xml | 1,348,319 | 9,124 | 2,359 | 1596 |
-| Cpp | 1,034,439 | 263,407 | 193,951 | 3544 |
+| Cpp | 1,034,457 | 263,406 | 193,955 | 3544 |
 | AssemblyGAS | 404,867 | 1,323 | 11,580 | 92 |
 | C | 402,602 | 86,527 | 80,827 | 1016 |
 
@@ -41,26 +41,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 23,605 · **Forks**: 6,561 · **Open issues**: 0 · **Contributors**: 939
+- **Stars**: 23,602 · **Forks**: 6,561 · **Open issues**: 0 · **Contributors**: 939
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 26 · **Open PRs**: 388 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 90947
+- **Releases**: 0 · **Merged PRs**: 26 · **Open PRs**: 389 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 90963
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 1 | 151 | 0 | 0 | 273 |
-| last60d | 2026-10-05 | 0 | 4 | 218 | 0 | 0 | 618 |
-| 90d | 2026-09-05 | 0 | 4 | 258 | 0 | 0 | 943 |
-| last180d | 2026-06-07 | 0 | 8 | 319 | 0 | 0 | 1708 |
-| 360d | 2025-12-09 | 0 | 11 | 360 | 0 | 0 | 3249 |
-| last720d | 2024-12-14 | 0 | 17 | 380 | 0 | 0 | 9591 |
-
-## Distribution status
-
-Reported by **51** distros on [repology.org](https://repology.org/project/jdk). **3** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+| 30d | 2026-11-05 | 0 | 1 | 154 | 0 | 0 | 283 |
+| last60d | 2026-10-06 | 0 | 4 | 224 | 0 | 0 | 628 |
+| 90d | 2026-09-06 | 0 | 4 | 264 | 0 | 0 | 953 |
+| last180d | 2026-06-08 | 0 | 8 | 322 | 0 | 0 | 1718 |
+| 360d | 2025-12-10 | 0 | 11 | 362 | 0 | 0 | 3259 |
+| last720d | 2024-12-15 | 0 | 17 | 381 | 0 | 0 | 9603 |
 
 ## Improve this data
 
@@ -71,4 +67,4 @@ Install metadata for jdk lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:26:43Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:27:57Z._
