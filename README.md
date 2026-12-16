@@ -14,13 +14,13 @@ x install jdk
 
 ## Code insight
 
-Total: **9,841,178** lines of code across **59807** files in the top 5 languages.
+Total: **9,841,795** lines of code across **59810** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 6,000,561 | 3,346,282 | 1,120,985 | 53552 |
+| Java | 6,000,765 | 3,346,373 | 1,121,001 | 53554 |
 | Xml | 1,348,322 | 9,124 | 2,359 | 1598 |
-| Cpp | 1,035,584 | 263,619 | 194,108 | 3546 |
+| Cpp | 1,035,802 | 263,660 | 194,148 | 3547 |
 | AssemblyGAS | 404,867 | 1,323 | 11,580 | 92 |
 | C | 402,754 | 86,594 | 80,853 | 1019 |
 
@@ -41,22 +41,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 23,629 · **Forks**: 6,565 · **Open issues**: 0 · **Contributors**: 942
+- **Stars**: 23,628 · **Forks**: 6,564 · **Open issues**: 0 · **Contributors**: 942
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 26 · **Open PRs**: 434 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 91074
+- **Releases**: 0 · **Merged PRs**: 26 · **Open PRs**: 433 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 91083
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 1 | 192 | 0 | 0 | 223 |
-| last60d | 2026-10-16 | 0 | 4 | 265 | 0 | 0 | 537 |
-| 90d | 2026-09-16 | 0 | 4 | 304 | 0 | 0 | 865 |
-| last180d | 2026-06-18 | 0 | 8 | 365 | 0 | 0 | 1711 |
-| 360d | 2025-12-20 | 0 | 11 | 405 | 0 | 0 | 3217 |
-| last720d | 2024-12-25 | 0 | 17 | 425 | 0 | 0 | 9626 |
+| 30d | 2026-11-16 | 0 | 1 | 191 | 0 | 0 | 228 |
+| last60d | 2026-10-17 | 0 | 4 | 265 | 0 | 0 | 542 |
+| 90d | 2026-09-17 | 0 | 4 | 305 | 0 | 0 | 870 |
+| last180d | 2026-06-19 | 0 | 8 | 365 | 0 | 0 | 1716 |
+| 360d | 2025-12-21 | 0 | 11 | 405 | 0 | 0 | 3222 |
+| last720d | 2024-12-26 | 0 | 17 | 424 | 0 | 0 | 9633 |
 
 ## Improve this data
 
@@ -67,4 +67,4 @@ Install metadata for jdk lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:17:24Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:12:45Z._
