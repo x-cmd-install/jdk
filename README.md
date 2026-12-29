@@ -41,22 +41,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 23,645 · **Forks**: 6,562 · **Open issues**: 0 · **Contributors**: 947
+- **Stars**: 23,646 · **Forks**: 6,564 · **Open issues**: 0 · **Contributors**: 947
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 26 · **Open PRs**: 455 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 91186
+- **Releases**: 0 · **Merged PRs**: 26 · **Open PRs**: 456 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 91186
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 194 | 0 | 0 | 168 |
-| last60d | 2026-10-29 | 0 | 1 | 282 | 0 | 0 | 473 |
-| 90d | 2026-09-29 | 0 | 4 | 326 | 0 | 0 | 820 |
-| last180d | 2026-07-01 | 0 | 8 | 387 | 0 | 0 | 1689 |
-| 360d | 2026-01-02 | 0 | 11 | 426 | 0 | 0 | 3242 |
-| last720d | 2025-01-07 | 0 | 17 | 446 | 0 | 0 | 9708 |
+| 30d | 2026-11-29 | 0 | 0 | 196 | 0 | 0 | 168 |
+| last60d | 2026-10-30 | 0 | 1 | 281 | 0 | 0 | 473 |
+| 90d | 2026-09-30 | 0 | 4 | 326 | 0 | 0 | 820 |
+| last180d | 2026-07-02 | 0 | 8 | 388 | 0 | 0 | 1689 |
+| 360d | 2026-01-03 | 0 | 11 | 427 | 0 | 0 | 3242 |
+| last720d | 2025-01-08 | 0 | 17 | 447 | 0 | 0 | 9690 |
 
 ## Improve this data
 
@@ -67,4 +67,4 @@ Install metadata for jdk lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:43:09Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:46:08Z._
