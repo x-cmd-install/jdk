@@ -2,7 +2,7 @@
   srcname: com.oracle.JDK64
   binname: com.oracle.JDK64
   visiblename: JDK 64 bit
-  version: 13.0.2
+  version: 12.0.2
   origversion: null
   status: legacy
   licenses:
@@ -13,13 +13,25 @@
   srcname: com.oracle.JDK64
   binname: com.oracle.JDK64
   visiblename: JDK 64 bit
-  version: 15.0.1
+  version: 12.0.2.1
   origversion: null
   status: legacy
   licenses:
     - Java SE license
   categories:
     - Development
+- repo: aur
+  srcname: jdk
+  binname: jre
+  visiblename: jre
+  version: 27.0.1.1
+  origversion: 27.0.1.1-1
+  status: newest
+  summary: Oracle Java Runtime Environment
+  maintainers:
+    - dbermond@aur
+  licenses:
+    - LicenseRef-custom
 - repo: aur
   srcname: jdk
   binname: jdk
@@ -40,18 +52,6 @@
   origversion: 27.0.1.1-1
   status: newest
   summary: Oracle Java documentation
-  maintainers:
-    - dbermond@aur
-  licenses:
-    - LicenseRef-custom
-- repo: aur
-  srcname: jdk
-  binname: jre
-  visiblename: jre
-  version: 27.0.1.1
-  origversion: 27.0.1.1-1
-  status: newest
-  summary: Oracle Java Runtime Environment
   maintainers:
     - dbermond@aur
   licenses:
@@ -137,7 +137,7 @@
   srcname: com.oracle.JDK64
   binname: com.oracle.JDK64
   visiblename: JDK 64 bit
-  version: 12.0.2
+  version: 13.0.2
   origversion: null
   status: legacy
   licenses:
@@ -148,7 +148,7 @@
   srcname: com.oracle.JDK64
   binname: com.oracle.JDK64
   visiblename: JDK 64 bit
-  version: 12.0.2.1
+  version: 15.0.1
   origversion: null
   status: legacy
   licenses:
@@ -314,7 +314,7 @@
   binname: jdk
   visiblename: devel/jdk/11
   version: 11.0.33.1.1.1
-  origversion: 11.0.33.1.1.1v0
+  origversion: 11.0.33.1.1.1p0v0
   status: legacy
   summary: OpenJDK Software Development Kit v11.0.33.1+1-1
   maintainers:
@@ -367,11 +367,47 @@
     - willysr@slackbuilds.org
   categories:
     - development
+- repo: vaur
+  srcname: jdk
+  binname: jdk
+  visiblename: jdk
+  version: 27.0.1.1
+  origversion: 27.0.1.1-1
+  status: newest
+  summary: Oracle Java Development Kit
+  maintainers:
+    - dbermond@aur
+  licenses:
+    - LicenseRef-custom
+- repo: vaur
+  srcname: jdk
+  binname: jdk-doc
+  visiblename: jdk-doc
+  version: 27.0.1.1
+  origversion: 27.0.1.1-1
+  status: newest
+  summary: Oracle Java documentation
+  maintainers:
+    - dbermond@aur
+  licenses:
+    - LicenseRef-custom
+- repo: vaur
+  srcname: jdk
+  binname: jre
+  visiblename: jre
+  version: 27.0.1.1
+  origversion: 27.0.1.1-1
+  status: newest
+  summary: Oracle Java Runtime Environment
+  maintainers:
+    - dbermond@aur
+  licenses:
+    - LicenseRef-custom
 - repo: npackd_stable64
   srcname: com.oracle.JDK64
   binname: com.oracle.JDK64
   visiblename: JDK 64 bit
-  version: 16.0.1
+  version: 1.6.0.25
   origversion: null
   status: legacy
   licenses:
@@ -383,7 +419,7 @@
   srcname: com.oracle.JDK64
   binname: com.oracle.JDK64
   visiblename: JDK 64 bit
-  version: 17.0.1
+  version: "13"
   origversion: null
   status: legacy
   licenses:
@@ -395,7 +431,55 @@
   srcname: com.oracle.JDK64
   binname: com.oracle.JDK64
   visiblename: JDK 64 bit
-  version: 17.0.2
+  version: 1.6.0.26
+  origversion: null
+  status: legacy
+  licenses:
+    - Java SE license
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable64
+  srcname: com.oracle.JDK64
+  binname: com.oracle.JDK64
+  visiblename: JDK 64 bit
+  version: "12"
+  origversion: null
+  status: legacy
+  licenses:
+    - Java SE license
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable64
+  srcname: com.oracle.JDK64
+  binname: com.oracle.JDK64
+  visiblename: JDK 64 bit
+  version: 12.0.1
+  origversion: null
+  status: legacy
+  licenses:
+    - Java SE license
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable64
+  srcname: com.oracle.JDK64
+  binname: com.oracle.JDK64
+  visiblename: JDK 64 bit
+  version: 11.0.2
+  origversion: null
+  status: legacy
+  licenses:
+    - Java SE license
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable64
+  srcname: com.oracle.JDK64
+  binname: com.oracle.JDK64
+  visiblename: JDK 64 bit
+  version: 13.0.1
   origversion: null
   status: legacy
   licenses:
@@ -455,7 +539,7 @@
   srcname: com.oracle.JDK64
   binname: com.oracle.JDK64
   visiblename: JDK 64 bit
-  version: 12.0.1
+  version: 16.0.1
   origversion: null
   status: legacy
   licenses:
@@ -467,7 +551,7 @@
   srcname: com.oracle.JDK64
   binname: com.oracle.JDK64
   visiblename: JDK 64 bit
-  version: 13.0.1
+  version: 17.0.1
   origversion: null
   status: legacy
   licenses:
@@ -479,55 +563,7 @@
   srcname: com.oracle.JDK64
   binname: com.oracle.JDK64
   visiblename: JDK 64 bit
-  version: "13"
-  origversion: null
-  status: legacy
-  licenses:
-    - Java SE license
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable64
-  srcname: com.oracle.JDK64
-  binname: com.oracle.JDK64
-  visiblename: JDK 64 bit
-  version: 1.6.0.25
-  origversion: null
-  status: legacy
-  licenses:
-    - Java SE license
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable64
-  srcname: com.oracle.JDK64
-  binname: com.oracle.JDK64
-  visiblename: JDK 64 bit
-  version: 1.6.0.26
-  origversion: null
-  status: legacy
-  licenses:
-    - Java SE license
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable64
-  srcname: com.oracle.JDK64
-  binname: com.oracle.JDK64
-  visiblename: JDK 64 bit
-  version: 11.0.2
-  origversion: null
-  status: legacy
-  licenses:
-    - Java SE license
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable64
-  srcname: com.oracle.JDK64
-  binname: com.oracle.JDK64
-  visiblename: JDK 64 bit
-  version: "12"
+  version: 17.0.2
   origversion: null
   status: legacy
   licenses:
@@ -559,20 +595,4 @@
     - LicenseRef-Oracle-Proprietary
   categories:
     - detectable
-  vulnerable: true
-- repo: wikidata
-  srcname: Q741303
-  visiblename: JDK
-  version: 21.0.6
-  origversion: null
-  status: legacy
-  summary: implementation of either one of the Java Platform, Standard Edition, Java Platform, Enterprise Edition, or Java Platform, Micro Edition platforms
-  vulnerable: true
-- repo: wikidata
-  srcname: Q741303
-  visiblename: JDK
-  version: 23.0.1
-  origversion: null
-  status: outdated
-  summary: implementation of either one of the Java Platform, Standard Edition, Java Platform, Enterprise Edition, or Java Platform, Micro Edition platforms
   vulnerable: true
