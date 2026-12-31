@@ -41,22 +41,26 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 23,652 · **Forks**: 6,566 · **Open issues**: 0 · **Contributors**: 947
+- **Stars**: 23,653 · **Forks**: 6,565 · **Open issues**: 0 · **Contributors**: 947
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 26 · **Open PRs**: 458 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 91189
+- **Releases**: 0 · **Merged PRs**: 26 · **Open PRs**: 465 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 91192
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 196 | 0 | 0 | 170 |
-| last60d | 2026-10-31 | 0 | 1 | 283 | 0 | 0 | 475 |
-| 90d | 2026-10-01 | 0 | 4 | 328 | 0 | 0 | 822 |
-| last180d | 2026-07-03 | 0 | 8 | 390 | 0 | 0 | 1691 |
-| 360d | 2026-01-04 | 0 | 11 | 429 | 0 | 0 | 3244 |
-| last720d | 2025-01-09 | 0 | 17 | 449 | 0 | 0 | 9671 |
+| 30d | 2026-12-01 | 0 | 0 | 201 | 0 | 0 | 173 |
+| last60d | 2026-11-01 | 0 | 1 | 291 | 0 | 0 | 478 |
+| 90d | 2026-10-02 | 0 | 4 | 334 | 0 | 0 | 825 |
+| last180d | 2026-07-04 | 0 | 8 | 397 | 0 | 0 | 1694 |
+| 360d | 2026-01-05 | 0 | 11 | 436 | 0 | 0 | 3247 |
+| last720d | 2025-01-10 | 0 | 17 | 456 | 0 | 0 | 9645 |
+
+## Distribution status
+
+Reported by **52** distros on [repology.org](https://repology.org/project/jdk). **6** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
 
 ## Improve this data
 
@@ -67,4 +71,4 @@ Install metadata for jdk lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:29:37Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:28:07Z._
